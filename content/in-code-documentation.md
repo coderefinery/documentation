@@ -173,6 +173,22 @@ practice you will find that for simple functions it is unnecessary to add a
 docstring when the function name and variable names already give enough
 information.
 
+## How in-code documentation connects to project-level documentation
+
+Comments and docstrings live inside your source files, so they primarily help
+readers who are inspecting or calling specific functions and modules. However,
+most users and new collaborators first need a higher-level entry point before
+diving into the code:
+
+- **In-code comments and docstrings** explain *why* code is written a certain
+  way and specify what individual functions expect and return.
+- **A `README` file** (next episode) gives visitors an immediate overview of the
+  project: what it does, how to install it, and how to run a first example.
+- **A static documentation website** (covered in {doc}`sphinx`) brings
+  multi-page tutorials, conceptual guides, equations, and reference pages
+  together on the web — and can even pull your docstrings automatically into
+  an API reference page so you do not have to write that reference twice.
+
 ---
 
 ```{keypoints}
