@@ -11,6 +11,22 @@
 We will take the first steps in creating documentation using Sphinx, and learn some
 MyST flavored Markdown syntax along the way.
 
+```{callout} Why move from in-code docs and a README to a static website?
+In the previous two episodes we looked at two distinct kinds of documentation:
+**in-code comments and docstrings** (close to individual functions for
+developers) and a **`README` file** (a single landing page for quick
+orientation).
+
+As a project grows, a single `README` becomes hard to navigate when you need
+step-by-step tutorials, conceptual explanations, mathematical equations,
+cross-referenced pages, or versioned manuals. A **static documentation site
+generator** like Sphinx turns plain-text Markdown files in your repository into
+a structured, searchable website — and, as we will see in
+[Exercise Sphinx-3](#api-exercise), it can also extract your in-code docstrings
+automatically into a web-browsable API reference, bridging code-level and
+user-facing documentation in one place.
+```
+
 ```{discussion} This lesson is built with Sphinx
 Try to compare the [source
 code](https://raw.githubusercontent.com/coderefinery/documentation/main/content/sphinx.md)
@@ -194,7 +210,7 @@ adding the line
 html_theme = "<my favorite theme>"
 ```
 in `conf.py`. 
-For instance you can use`sphinx_rtd_theme` 
+For instance you can use `sphinx_rtd_theme`
 to have the Read the Docs look
 (make sure the `sphinx_rtd_theme` python package is available first)
 `````
@@ -213,7 +229,7 @@ but a more complex format called ReStructured Text (ReST).
 
 `````{exercise} Sphinx-2: Add more content to your example documentation
 
-1. Add a entry below `some-feature.md` labeled `another-feature.md` (or a better name) to the `index.md` file.
+1. Add an entry below `some-feature.md` labeled `another-feature.md` (or a better name) to the `index.md` file.
 2. Create a file `another-feature.md` in the same directory as the `index.md` file.
 3. Add some content to `another-feature.md`, rebuild with `sphinx-build . _build`, and refresh the browser to look at the results.
 4. Use the [MyST Typography](https://myst-parser.readthedocs.io/en/latest/syntax/typography.html) page as help.
@@ -341,7 +357,7 @@ autodoc2_packages = [
 ```
 If you already have extensions from another exercise, just add `"autodoc2"` to the existing list.
 
-4. Add `apidocs/index` to the toctree in `index.md`.
+3. Add `apidocs/index` to the toctree in `index.md`.
 ````md
 ```{toctree}
 :maxdepth: 2
@@ -349,9 +365,10 @@ If you already have extensions from another exercise, just add `"autodoc2"` to t
 
 ...
 apidocs/index
+```
 ````
 
-5. Re-build the documentation and check the "API reference" section.
+4. Re-build the documentation and check the "API reference" section.
 `````
 
 (jupyter-exercise)=
@@ -359,7 +376,7 @@ apidocs/index
 
 `````{exercise} Sphinx-4: Writing Sphinx content with Jupyter
 
-1. For simplicity, create a text-based notebook files `flower.md` in the same directory as the `index.md` file. This file will be converted to a Jupyter notebook by the `myst_nb` Sphinx extension and then executed by Jupyter. Fill the file with the following content:
+1. For simplicity, create a text-based notebook file `flower.md` in the same directory as the `index.md` file. This file will be converted to a Jupyter notebook by the `myst_nb` Sphinx extension and then executed by Jupyter. Fill the file with the following content:
 ````md
 ---
 file_format: mystnb

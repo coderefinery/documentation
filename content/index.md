@@ -34,7 +34,7 @@ what makes documentation important and useful and how to best maintain it.
 ```{prereq}
 1. Basic understanding of Git.
 
-2. For the Sphinx part, You need to have
+2. For the Sphinx part, you need to have
    [sphinx](https://www.sphinx-doc.org) and [sphinx_rtd_theme](https://sphinx-rtd-theme.readthedocs.io/) installed
    (they are part of the [coderefinery environment](https://coderefinery.github.io/installation/conda-environment/)).
 
@@ -50,8 +50,10 @@ to [GitHub Pages](https://pages.github.com).
 
 
 ```{csv-table}
+:header-rows: 1
 :widths: auto
 :delim: ;
+Duration ; Topic
 5 min ; Intro
 5 min ; {doc}`in-code-documentation`
 10 min ; {doc}`writing-readme-files`

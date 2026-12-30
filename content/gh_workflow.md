@@ -57,7 +57,7 @@ On GitLab servers, it depends on the configuration.
 Generate the repository to be used as the starting point. 
 Repositories can be generated from templates,
 created from imports, or created as empty and filled with a push
-from you own machine.
+from your own machine.
 
 
 :::::{tabs}
@@ -71,7 +71,7 @@ on GitHub and create a copy to your namespace.
 - Click on "Create a repository".
 :::
 :::{group-tab} GitLab
-Oh GitLab, althoug a "template" feature is present, 
+On GitLab, although a "template" feature is present,
 its use is more constrained, so we will instead *import*
 the template repository from GitHub.
 
@@ -96,7 +96,7 @@ You will see that GitLab is basically cloning the GitHub project.
 
 
 **Step 2**: Browse the new repository.
-- It will look very familar to the previous episode.
+- It will look very familiar to the previous episode.
 - However, we have moved the documentation part under `doc/` (many projects do it this
   way). But it is still a Sphinx documentation project.
 - The source code for your project could then go under `src/`.
@@ -138,7 +138,7 @@ jobs:
           force_orphan: true
 :::
 - You don't need to understand all of the above
-  -- you should mainly pay attention the highlighted lines
+  -- you should mainly pay attention to the highlighted lines
   which are shell commands (we know this because they are part of a `run: |` section).
   The first uses `pip` to install the dependencies and the second runs `sphinx-build`
   to actually build the documentation (as we saw in the previous episode).
@@ -170,7 +170,7 @@ create-pages:
 
 :::::{tabs}
 ::::{group-tab} GitHub
-Note that once the documentation created 
+Note that once the documentation is created
 it is pushed to a separate branch called 'gh-pages'
 (this is what the action `peaceiris/actions-gh-pages` does).
 
@@ -180,8 +180,8 @@ it is pushed to a separate branch called 'gh-pages'
   - In the **Branch** section: choose "gh-pages" and "/ (root)" in the dropdown menus
   and click the **Save** button.
 - You should now be able to verify the pages deployment in the "Actions" list 
-  ([this is how it looks like](https://github.com/coderefinery/documentation/actions)
-  for this lesson material).
+  (see [the GitHub Actions page for this lesson](https://github.com/coderefinery/documentation/actions)
+  for an example).
 - You can verify that the repository has now a branch named `gh-pages`
   which contains the generated documentation
   (and only that).
@@ -218,13 +218,13 @@ To find out the exact URL,
 go to the main page of your project
 and on the right 
 (under the "Project Information" header)
-click on the "GitLab Pages" link).
+click on the "GitLab Pages" link.
 ::::
 :::::
 
 **Step 6 (optional)**: Verify refreshing the documentation
 - Commit some changes to your documentation
-- Verify that the documentation website refreshes after your changes (can take few seconds or a minute)
+- Verify that the documentation website refreshes after your changes (can take a few seconds or a minute)
 ::::::
 
 ## Exercise - Sphinx documentation on GitHub Pages
@@ -292,6 +292,6 @@ What do you need to change in the workflow file?
 
 ```{keypoints}
 - Sphinx makes simple HTML (and more) files, so it is easy to find a place to host them.
-- Github Pages + Github Actions provides a convenient way to make
+- GitHub Pages + GitHub Actions provides a convenient way to make
   sites and host them on the web, and GitLab offers a similar workflow.
 ```

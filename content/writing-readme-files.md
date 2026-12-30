@@ -12,7 +12,7 @@ to make a basic one, and it's easy to expand as needed.
 
 ## Demonstration: Have fun testing some README features
 
-````{exercise} Exercise README-1: Have fun testing some README features you may not have heard about
+`````{exercise} Exercise README-1: Have fun testing some README features you may not have heard about
 
 - Test the effect of adding the following to your GitHub README ([read
   more](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#alerts)):
@@ -44,19 +44,35 @@ to make a basic one, and it's easy to expand as needed.
   </details>
   ```
 
-- Would you like to add a badge like this one: [![please replace with alt text](https://img.shields.io/badge/anytext-youlike-blue)](https://example.org)?
+- Would you like to add a badge like this one: [![Example badge showing anytext youlike](https://img.shields.io/badge/anytext-youlike-blue)](https://example.org)?
 
-  Badge that links to a website (see also <https://shields.io/>):
+  Badge that links to a website (see also <https://shields.io/>; replace the alt text inside `[...]` with a short description of what the badge shows for screen-reader users):
   ```markdown
-  [![please replace with alt text](https://img.shields.io/badge/anytext-youlike-blue)](https://example.org)
+  [![Example badge showing anytext youlike](https://img.shields.io/badge/anytext-youlike-blue)](https://example.org)
   ```
   Badge without link:
   ```markdown
-  ![please replace with alt text](https://img.shields.io/badge/anytext-youlike-blue)
+  ![Example badge showing anytext youlike](https://img.shields.io/badge/anytext-youlike-blue)
   ```
 
+- You can embed simple text-based flowcharts and diagrams directly in Markdown
+  using [Mermaid syntax](https://mermaid.js.org/intro/). Both
+  [GitHub](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams)
+  and [GitLab](https://docs.gitlab.com/user/markdown/#mermaid) render fenced
+  `mermaid` code blocks automatically (and Sphinx supports them through
+  [sphinxcontrib-mermaid](https://github.com/mgaitan/sphinxcontrib-mermaid)):
+  ````markdown
+  ```mermaid
+  graph LR
+      A["Raw data"] --> B["Preprocess"] --> C["Analyze"] --> D["Publish"]
+  ```
+  ````
+  Mermaid works well for compact workflow or architecture sketches that stay
+  version-controlled alongside your text, though fine-grained visual layout
+  control can become cumbersome for large diagrams.
+
 - Know about other tips and tricks? Please share them (send a pull request to this lesson).
-````
+`````
 
 
 ## Optional Exercise: Improve the README for your own project
